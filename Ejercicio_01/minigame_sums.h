@@ -11,6 +11,7 @@ enum class SumGameState
 {
 	Starting,
 	Playing,
+	Answering,
 	Ending
 };
 
@@ -26,6 +27,11 @@ private:
 
 	float currentSum;
 	float currentNumber;
+	float numbersShown;
+
+	float answeredCorrectly;
+	float timesAnswered;
+
 	std::chrono::steady_clock::time_point lastNumTime;
 
 	SumGameState currentState;
@@ -38,6 +44,7 @@ public:
 
 	template <Number T>
 	T getSumNumber();
+	float getAnswer();
 
 	void Update() override;
 	void Draw() override;

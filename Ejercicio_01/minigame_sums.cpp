@@ -15,13 +15,51 @@ MinigameSums::MinigameSums()
 	isCheatMode = false;
 }
 
+float MinigameSums::getAnswer()
+{
+	float answer;
+	bool isValid = true;
+	do
+	{
+		cout << "\n";
+		cout << "\tSUMS MINIGAME\n";
+		cout << "\n";
+		if (isCheatMode) cout << "\tSum: " << currentSum << "\n";
+		else cout << "                                    \n";
+		cout << "\n" << (isValid ? "\n" : "\tInvalid answer!\n");
+		cout << "\tANSWER: ";
+
+		cin >> answer;
+		if (!cin)
+		{
+			cin.clear();
+			cin.ignore();
+			isValid = false;
+		}
+		else
+			isValid = true;
+
+		system("cls");
+	} while (!isValid);
+	return answer;
+}
+
 void MinigameSums::Update()
 {
 	char input = '\0';
 	if (_kbhit()) input = _getch();
 
 	if (input == '0')
-		nextScene = SceneType::MainMenu;
+	{
+		if (currentState == SumGameState::Starting)
+			nextScene = SceneType::MainMenu;
+		else
+		{
+			currentState = SumGameState::Starting;
+			system("cls");
+			hideCursor();
+		}
+	}
 
 	if (input == 'P' || input == 'p')
 		isCheatMode = !isCheatMode;
@@ -42,6 +80,8 @@ void MinigameSums::Update()
 			currentState = SumGameState::Playing;
 			lastNumTime = chrono::steady_clock::now() - chrono::seconds(WAIT_PER_VALUE);
 			currentSum = 0;
+			answeredCorrectly = 0;
+			numbersShown = 0;
 		}
 		break;
 	}
@@ -51,15 +91,30 @@ void MinigameSums::Update()
 
 		if (chrono::duration<float>(now - lastNumTime).count() >= WAIT_PER_VALUE)
 		{
-			if (!isHardMode)
-				currentNumber = getSumNumber<int>();
+			if (numbersShown >= VALUES_PER_SEQUENCE)
+			{
+				currentState = SumGameState::Answering;
+				system("cls");
+			}
 			else
-				currentNumber = getSumNumber<float>();
-			currentSum += currentNumber;
-			lastNumTime = now;
+			{
+				if (!isHardMode)
+					currentNumber = getSumNumber<int>();
+				else
+					currentNumber = getSumNumber<float>();
+				currentSum += currentNumber;
+				numbersShown++;
+				lastNumTime = now;
+			}
 		}
 		break;
 	}
+	case SumGameState::Answering:
+	{
+		getAnswer();
+		break;
+	}
+
 	case SumGameState::Ending:
 		break;
 	default:
@@ -71,6 +126,8 @@ void MinigameSums::Update()
 void MinigameSums::Draw()
 {
 	goToCoordinates(1, 1);
+	cout << (time(0) % 2 == 0 ? ". " : "..");
+
 	switch (currentState)
 	{
 	case SumGameState::Starting:
@@ -96,7 +153,6 @@ void MinigameSums::Draw()
 		cout << "\n";
 		if (isCheatMode) cout << "\tSum: " << currentSum << "\n";
 		else cout << "                                    ";
-
 		break;
 	case SumGameState::Ending:
 		break;
