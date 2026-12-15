@@ -26,14 +26,25 @@ void MinigameSums::Update()
 	{
 	case SumGameState::Starting:
 	{
-		if (input != '\0' && input != '0')
+		if (input == '1' || input == '2')
 		{
-			currentState = SumGameState::Playing;
+			if (input == '1')
+				isHardMode = false;
+			else
+				isHardMode = true;
+
 			system("cls");
+			currentState = SumGameState::Playing;
 		}
 		break;
 	}
 	case SumGameState::Playing:
+		if (!isHardMode)
+			cout << getSumNumber<int>() << " ";
+		else
+			cout << getSumNumber<float>() << " ";
+
+
 		break;
 	case SumGameState::Ending:
 		break;
@@ -56,7 +67,9 @@ void MinigameSums::Draw()
 		cout << "\tscreen and return the result of\n";
 		cout << "\ttheir sum.\n";
 		cout << "\n";
-		cout << "\tPress any key to start (0 to exit)\n";
+		cout << "\t1 - NORMAL mode\n";
+		cout << "\t2 - HARD mode\n";
+		cout << "\t0 - Exit\n";
 		break;
 	case SumGameState::Playing:
 		break;
