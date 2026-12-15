@@ -214,8 +214,6 @@ void MinigameTrivia::Draw()
 		cout << "\n";
 		cout << "\tPress 0 to exit...\n";
 		break;
-	default:
-		break;
 	}
 }
 

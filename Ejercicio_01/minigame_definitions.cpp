@@ -124,6 +124,8 @@ void MinigameDefinitions::Update()
 			currentState = DefinitionsGameState::Starting;
 			system("cls");
 			hideCursor();
+			timesAnswered = 0;
+			answeredCorrectly = 0;
 		}
 	}
 
@@ -157,8 +159,21 @@ void MinigameDefinitions::Update()
 		break;
 	case DefinitionsGameState::Answering:
 	{
+		if (getAnswer() == currentWord.word)
+			answeredCorrectly++;
+		timesAnswered++;
 
-		getAnswer();
+		if (timesAnswered >= DEFINITION_COUNT)
+		{
+			currentState = DefinitionsGameState::Ending;
+			system("cls");
+		}
+		else
+		{
+			wordFuture = fetchWordAsync();
+			system("cls");
+			currentState = DefinitionsGameState::Loading;
+		}
 		break;
 	}
 	case DefinitionsGameState::Ending:
@@ -199,8 +214,15 @@ void MinigameDefinitions::Draw()
 	case DefinitionsGameState::Answering:
 		break;
 	case DefinitionsGameState::Ending:
-		break;
-	default:
+		cout << "\n";
+		cout << "\tDEFINITIONS MINIGAME\n";
+		cout << "\n";
+		cout << "\tGame ended!\n";
+		cout << "\tLanguage: " << (spanishMode ? "SPANISH" : "ENGLISH") << "\n";
+		cout << "\tAnswered Correctly: " << answeredCorrectly << "/" << DEFINITION_COUNT << "\n";
+		cout << "\n";
+		cout << "\tPress 0 to exit...\n";
+	break;	default:
 		break;
 	}
 }

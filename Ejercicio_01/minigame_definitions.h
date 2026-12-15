@@ -34,7 +34,7 @@ private:
 	
 	std::future<WordDefinition> wordFuture;
 	WordDefinition currentWord;
-	int currentDefinition;
+	int timesAnswered;
 	int answeredCorrectly;
 
 	bool spanishMode;
