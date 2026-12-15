@@ -18,10 +18,13 @@ MinigameTrivia::MinigameTrivia()
 
 	isCheatMode = false;
 	currentState = TriviaGameState::Starting;
+	categoryName = "";
 }
 
-void MinigameTrivia::LoadQuestions(TriviaCategory category)
+void MinigameTrivia::loadQuestions(TriviaCategory category)
 {
+	answeredCorrectly = 0;
+	currentIndex = 0;
 	questions.clear();
 
 	string path = "questions/";
@@ -64,25 +67,6 @@ void MinigameTrivia::LoadQuestions(TriviaCategory category)
 		random_device rd;
 		mt19937 gen(rd());
 		shuffle(questions.begin(), questions.end(), gen);
-
-		system("cls");
-		for (auto q : questions)
-		{
-			cout << "\n";
-			cout << "\t" << q.question << "\n";
-			cout << "\n";
-
-			string correctAnswerText = q.answers[q.correctAnswer];
-			shuffle(begin(q.answers), end(q.answers), gen);
-
-			for (int i = 0; i < 4; i++)
-			{
-				cout << "\t" << (q.answers[i] == correctAnswerText ? "+" : "-") << " ";
-				cout << q.answers[i] << "\n";
-			}
-			cout << "\n";
-		}
-		system("pause");
 	}
 	catch (const exception& e)
 	{
@@ -90,6 +74,23 @@ void MinigameTrivia::LoadQuestions(TriviaCategory category)
 	}
 
 
+}
+
+bool MinigameTrivia::nextQuestion(int index)
+{
+	system("cls");
+	currentIndex = index;
+
+	if (currentIndex >= questions.size())
+		return false;
+	else
+	{
+		random_device rd;
+		mt19937 gen(rd());
+
+		currentCorrectAnswer = questions[currentIndex].answers[questions[currentIndex].correctAnswer];
+		shuffle(begin(questions[currentIndex].answers), end(questions[currentIndex].answers), gen);
+	}
 }
 
 void MinigameTrivia::Update()
@@ -120,28 +121,44 @@ void MinigameTrivia::Update()
 			switch (input)
 			{
 			case '1':
-				LoadQuestions(TriviaCategory::Gaming);
+				loadQuestions(TriviaCategory::Gaming);
+				categoryName = "Gaming";
 				break;
 			case '2':
-				LoadQuestions(TriviaCategory::History);
+				loadQuestions(TriviaCategory::History);
+				categoryName = "History";
 				break;
 			case '3':
-				LoadQuestions(TriviaCategory::Anime);
+				loadQuestions(TriviaCategory::Anime);
+				categoryName = "Anime";
 				break;
 			case '4':
-				LoadQuestions(TriviaCategory::Geography);
+				loadQuestions(TriviaCategory::Geography);
+				categoryName = "Geography";
 				break;
 			case '5':
-				LoadQuestions(TriviaCategory::Music);
+				loadQuestions(TriviaCategory::Music);
+				categoryName = "Music";
 				break;
 			}
 			currentState = TriviaGameState::Playing;
+			nextQuestion(0);
 			system("cls");
 		}
 
 		break;
 	case TriviaGameState::Playing:
+	{
+		if (input >= '1' && input <= '4')
+		{
+			if (questions[currentIndex].answers[input - 48 - 1] == currentCorrectAnswer)
+				answeredCorrectly++;
+			if (!nextQuestion(currentIndex + 1))
+				currentState = TriviaGameState::Ending;
+		}
+
 		break;
+	}
 	case TriviaGameState::Ending:
 		break;
 	default:
@@ -173,8 +190,29 @@ void MinigameTrivia::Draw()
 		cout << "\t" << (isCheatMode ? "CHEAT MODE ON" : "               ") << "\n";
 		break;
 	case TriviaGameState::Playing:
+		cout << "\n";
+		cout << "\tTRIVIA MINIGAME\n";
+		cout << "\n";
+		cout << "\tQuestion N-" << currentIndex << "\n";
+		cout << "\n";
+		cout << "\t" << questions[currentIndex].question << "\n";
+		cout << "\n";
+
+		for (int i = 0; i < 4; i++)
+		{
+			cout << "\t" << i + 1 << " " << (questions[currentIndex].answers[i] == currentCorrectAnswer && isCheatMode ? "+" : "-") << " ";
+			cout << questions[currentIndex].answers[i] << "\n";
+		}
 		break;
 	case TriviaGameState::Ending:
+		cout << "\n";
+		cout << "\tTRIVIA MINIGAME\n";
+		cout << "\n";
+		cout << "\tGame ended!\n";
+		cout << "\tCategory: " <<  categoryName << "\n";
+		cout << "\tAnswered Correctly: " << answeredCorrectly << "/" << questions.size() << "\n";
+		cout << "\n";
+		cout << "\tPress 0 to exit...\n";
 		break;
 	default:
 		break;

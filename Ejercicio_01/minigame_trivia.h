@@ -1,5 +1,6 @@
 #pragma once
 #include <vector>
+#include <string>
 #include "scene.h"
 
 enum class TriviaGameState
@@ -32,13 +33,20 @@ private:
 	TriviaGameState currentState;
 	bool isCheatMode;
 
+	int currentIndex;
+	std::string currentCorrectAnswer;
+	std::string categoryName;
+
+	int answeredCorrectly;
+
 	std::vector<TriviaQuestion> questions;
 
 public:
 
 	MinigameTrivia();
 
-	void LoadQuestions(TriviaCategory category);
+	void loadQuestions(TriviaCategory category);
+	bool nextQuestion(int index);
 
 	void Update() override;
 	void Draw() override;
