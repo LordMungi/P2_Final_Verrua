@@ -64,4 +64,7 @@
     </ClInclude>
     <ClInclude Include="minigame_sums.tpp" />
   </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
 </Project>
