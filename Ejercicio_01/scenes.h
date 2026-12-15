@@ -5,5 +5,6 @@ enum class SceneType
 	MainMenu,
 	MinigameSums,
 	MinigameTrivia,
-	MinigameDefinitions
+	MinigameDefinitions,
+	Exit
 };

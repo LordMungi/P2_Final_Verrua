@@ -123,15 +123,19 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="AwesomeLibrary.cpp" />
     <ClCompile Include="game.cpp" />
     <ClCompile Include="minigame_sums.cpp" />
     <ClCompile Include="main.cpp" />
     <ClCompile Include="main_menu.cpp" />
+    <ClCompile Include="scene.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="AwesomeLibrary.h" />
     <ClInclude Include="game.h" />
     <ClInclude Include="main_menu.h" />
     <ClInclude Include="minigame_sums.h" />
+    <ClInclude Include="scene.h" />
     <ClInclude Include="scenes.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />

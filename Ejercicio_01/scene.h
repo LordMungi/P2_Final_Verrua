@@ -9,5 +9,5 @@ public:
 
 	virtual void Update() = 0;
 	virtual void Draw() = 0;
-	virtual SceneType ShouldTransition();
+	virtual SceneType ShouldTransition() = 0;
 };

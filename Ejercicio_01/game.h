@@ -5,6 +5,7 @@ class Game
 {
 private:
 
+	bool isRunning;
 	Scene* currentScene;
 
 	void changeScene(SceneType scene);
@@ -12,6 +13,7 @@ private:
 public:
 
 	Game();
+	~Game();
 
 	void run();
 
