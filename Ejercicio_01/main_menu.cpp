@@ -30,7 +30,7 @@ void MainMenu::Update()
 		case '3':
 			nextScene = SceneType::MinigameDefinitions;
 			break;
-		case '4':
+		case '0':
 			nextScene = SceneType::Exit;
 			break;
 		default:
@@ -48,7 +48,8 @@ void MainMenu::Draw()
 	cout << "\t1 - Sums\n";
 	cout << "\t2 - Trivia\n";
 	cout << "\t3 - Definitions\n";
-	cout << "\t4 - Exit\n";
+	cout << "\n";
+	cout << "\t0 - Exit\n";
 }
 
 SceneType MainMenu::ShouldTransition()

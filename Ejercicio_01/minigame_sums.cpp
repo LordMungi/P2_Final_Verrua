@@ -140,7 +140,6 @@ void MinigameSums::Update()
 void MinigameSums::Draw()
 {
 	goToCoordinates(1, 1);
-	cout << (time(0) % 2 == 0 ? ". " : "..");
 
 	switch (currentState)
 	{
@@ -154,6 +153,7 @@ void MinigameSums::Draw()
 		cout << "\n";
 		cout << "\t1 - NORMAL mode\n";
 		cout << "\t2 - HARD mode\n";
+		cout << "\n";
 		cout << "\t0 - Exit\n";
 		cout << "\n";
 		cout << "\tPress P to toggle Cheat Mode\n";

@@ -1,6 +1,7 @@
 #include "game.h"
 #include "main_menu.h"
 #include "minigame_sums.h"
+#include "minigame_trivia.h"
 #include <cstdlib>
 #include <time.h>
 
@@ -46,6 +47,7 @@ void Game::changeScene(SceneType scene)
 		currentScene = new MinigameSums();
 		break;
 	case SceneType::MinigameTrivia:
+		currentScene = new MinigameTrivia();
 		break;
 	case SceneType::MinigameDefinitions:
 		break;
