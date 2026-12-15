@@ -1,0 +1,17 @@
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/tools/brotli/brotli.exe
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/lib/brotlienc.lib
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/bin/brotlienc.dll
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/lib/brotlidec.lib
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/bin/brotlidec.dll
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/lib/brotlicommon.lib
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/bin/brotlicommon.dll
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/share/unofficial-brotli/unofficial-brotli-config.cmake
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/share/unofficial-brotli/unofficial-brotli-config-debug.cmake
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/lib/pkgconfig/libbrotlicommon.pc
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/lib/pkgconfig/libbrotlidec.pc
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/lib/pkgconfig/libbrotlienc.pc
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/share/man/man1/brotli.1
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/share/man/man3/constants.h.3
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/share/man/man3/decode.h.3
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/share/man/man3/encode.h.3
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/brotli_x64-windows/debug/share/man/man3/types.h.3

@@ -27,11 +27,14 @@
     <ClCompile Include="minigame_sums.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="scene.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
     <ClCompile Include="AwesomeLibrary.cpp">
       <Filter>Resource Files</Filter>
+    </ClCompile>
+    <ClCompile Include="minigame_definitions.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="minigame_trivia.cpp">
+      <Filter>Source Files</Filter>
     </ClCompile>
   </ItemGroup>
   <ItemGroup>
@@ -53,5 +56,12 @@
     <ClInclude Include="AwesomeLibrary.h">
       <Filter>Resource Files</Filter>
     </ClInclude>
+    <ClInclude Include="minigame_definitions.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="minigame_trivia.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="minigame_sums.tpp" />
   </ItemGroup>
 </Project>

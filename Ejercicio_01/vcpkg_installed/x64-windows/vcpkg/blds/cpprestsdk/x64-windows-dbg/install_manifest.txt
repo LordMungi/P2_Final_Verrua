@@ -1,0 +1,6 @@
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/cpprestsdk_x64-windows/debug/lib/cpprest_2_10d.lib
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/cpprestsdk_x64-windows/debug/bin/cpprest_2_10d.dll
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/cpprestsdk_x64-windows/debug/lib/share/cpprestsdk/cpprestsdk-config.cmake
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/cpprestsdk_x64-windows/debug/lib/share/cpprestsdk/cpprestsdk-config-version.cmake
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/cpprestsdk_x64-windows/debug/lib/share/cpprestsdk/cpprestsdk-targets.cmake
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/cpprestsdk_x64-windows/debug/lib/share/cpprestsdk/cpprestsdk-targets-debug.cmake

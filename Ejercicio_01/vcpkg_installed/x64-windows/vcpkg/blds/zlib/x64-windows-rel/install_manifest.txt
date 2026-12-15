@@ -1,0 +1,4 @@
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/zlib_x64-windows/lib/zlib.lib
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/zlib_x64-windows/bin/zlib1.dll
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/zlib_x64-windows/include/zconf.h
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/pkgs/zlib_x64-windows/include/zlib.h

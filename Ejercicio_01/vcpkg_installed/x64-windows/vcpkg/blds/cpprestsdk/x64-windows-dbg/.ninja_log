@@ -1,0 +1,27 @@
+# ninja log v7
+8	4452	8190303266601846	src/CMakeFiles/cpprest.dir/pch/stdafx.cpp.obj	e6b30ba4d2867b54
+4472	4732	8190303311240108	src/CMakeFiles/cpprest.dir/http/common/http_helpers.cpp.obj	dc3c2778ee8ed8f1
+4460	4744	8190303311118453	src/CMakeFiles/cpprest.dir/http/client/http_client_msg.cpp.obj	6b87b97f9bbc8262
+4532	4835	8190303311838508	src/CMakeFiles/cpprest.dir/json/json_serialization.cpp.obj	b12a3209cfc67be
+4498	5353	8190303311505075	src/CMakeFiles/cpprest.dir/http/listener/http_server_api.cpp.obj	bd08a78e4ce5feb1
+4491	5786	8190303311431938	src/CMakeFiles/cpprest.dir/http/listener/http_listener_msg.cpp.obj	d7131c6bd6f445f7
+4745	5878	8190303313967632	src/CMakeFiles/cpprest.dir/uri/uri_builder.cpp.obj	17dc68bc365d4a0b
+4466	5897	8190303311178432	src/CMakeFiles/cpprest.dir/http/common/http_compression.cpp.obj	de60ad6be74d5
+4519	5920	8190303311708522	src/CMakeFiles/cpprest.dir/json/json.cpp.obj	3c6be49696399e74
+4835	5962	8190303314877343	src/CMakeFiles/cpprest.dir/utilities/asyncrt_utils.cpp.obj	e4c346cd78bc68be
+4526	6066	8190303311778531	src/CMakeFiles/cpprest.dir/json/json_parsing.cpp.obj	b725ca885e180779
+5354	6075	8190303320063345	src/CMakeFiles/cpprest.dir/utilities/base64.cpp.obj	e2ddc0478975588c
+4732	6295	8190303313845975	src/CMakeFiles/cpprest.dir/uri/uri.cpp.obj	24be3091249581f1
+5879	6411	8190303325308995	src/CMakeFiles/cpprest.dir/pplx/pplxwin.cpp.obj	1e4369315bd9308e
+5787	6884	8190303324395338	src/CMakeFiles/cpprest.dir/utilities/web_utilities.cpp.obj	376316d547753508
+4485	6940	8190303311361939	src/CMakeFiles/cpprest.dir/http/listener/http_listener.cpp.obj	d81d289d032d7d17
+4454	7053	8190303311057320	src/CMakeFiles/cpprest.dir/http/client/http_client.cpp.obj	a2898839e0f213d
+5921	7200	8190303325724686	src/CMakeFiles/cpprest.dir/streams/fileio_win32.cpp.obj	dc394a42c654b17
+4512	7551	8190303311636846	src/CMakeFiles/cpprest.dir/http/oauth/oauth2.cpp.obj	a05a1b38a40d91b
+4505	8127	8190303311565070	src/CMakeFiles/cpprest.dir/http/oauth/oauth1.cpp.obj	5349d8572559e6c8
+4478	8262	8190303311300093	src/CMakeFiles/cpprest.dir/http/common/http_msg.cpp.obj	549c183d52139e2c
+5898	8814	8190303325507349	src/CMakeFiles/cpprest.dir/http/client/http_client_winhttp.cpp.obj	bc5bb1e4a6b16f7e
+5963	9319	8190303326148966	src/CMakeFiles/cpprest.dir/http/listener/http_server_httpsys.cpp.obj	d08d8243f1a38d38
+9319	10444	8190303370521600	Binaries/cpprest_2_10d.dll	bedff8dffd5eefd3
+9319	10444	8190303370521600	Binaries/cpprest_2_10d.lib	bedff8dffd5eefd3
+10444	10616	8190303370960287	CMakeFiles/install.util	1183a5cb88a59a25

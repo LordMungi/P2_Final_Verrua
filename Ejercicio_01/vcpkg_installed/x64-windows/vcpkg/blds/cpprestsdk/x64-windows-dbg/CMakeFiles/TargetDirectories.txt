@@ -1,0 +1,13 @@
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/CMakeFiles/test.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/CMakeFiles/edit_cache.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/CMakeFiles/rebuild_cache.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/CMakeFiles/list_install_components.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/CMakeFiles/install.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/CMakeFiles/install/local.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/src/CMakeFiles/cpprest.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/src/CMakeFiles/test.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/src/CMakeFiles/edit_cache.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/src/CMakeFiles/rebuild_cache.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/src/CMakeFiles/list_install_components.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/src/CMakeFiles/install.dir
+C:/Users/Mungi/source/repos/P2_Final_Verrua/Ejercicio_01/vcpkg_installed/x64-windows/vcpkg/blds/cpprestsdk/x64-windows-dbg/src/CMakeFiles/install/local.dir
