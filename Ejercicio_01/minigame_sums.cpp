@@ -12,6 +12,7 @@ MinigameSums::MinigameSums()
 	nextScene = SceneType::MinigameSums;
 	hideCursor();
 	currentState = SumGameState::Starting;
+	isCheatMode = false;
 }
 
 void MinigameSums::Update()
@@ -21,6 +22,10 @@ void MinigameSums::Update()
 
 	if (input == '0')
 		nextScene = SceneType::MainMenu;
+
+	if (input == 'P' || input == 'p')
+		isCheatMode = !isCheatMode;
+
 
 	switch (currentState)
 	{
@@ -35,17 +40,26 @@ void MinigameSums::Update()
 
 			system("cls");
 			currentState = SumGameState::Playing;
+			lastNumTime = chrono::steady_clock::now() - chrono::seconds(WAIT_PER_VALUE);
+			currentSum = 0;
 		}
 		break;
 	}
 	case SumGameState::Playing:
-		if (!isHardMode)
-			cout << getSumNumber<int>() << " ";
-		else
-			cout << getSumNumber<float>() << " ";
+	{
+		chrono::steady_clock::time_point now = chrono::steady_clock::now();
 
-		system("pause");
+		if (chrono::duration<float>(now - lastNumTime).count() >= WAIT_PER_VALUE)
+		{
+			if (!isHardMode)
+				currentNumber = getSumNumber<int>();
+			else
+				currentNumber = getSumNumber<float>();
+			currentSum += currentNumber;
+			lastNumTime = now;
+		}
 		break;
+	}
 	case SumGameState::Ending:
 		break;
 	default:
@@ -70,8 +84,19 @@ void MinigameSums::Draw()
 		cout << "\t1 - NORMAL mode\n";
 		cout << "\t2 - HARD mode\n";
 		cout << "\t0 - Exit\n";
+		cout << "\n";
+		cout << "\tPress P to toggle Cheat Mode\n";
+		cout << "\t" << (isCheatMode ? "CHEAT MODE ON" : "               ") << "\n";
 		break;
 	case SumGameState::Playing:
+		cout << "\n";
+		cout << "\tSUMS MINIGAME\n";
+		cout << "\n";
+		cout << "\t" << (currentNumber >= 0 ? "+" : "") << currentNumber << "                       \n";
+		cout << "\n";
+		if (isCheatMode) cout << "\tSum: " << currentSum << "\n";
+		else cout << "                                    ";
+
 		break;
 	case SumGameState::Ending:
 		break;

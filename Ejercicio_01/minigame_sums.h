@@ -2,6 +2,7 @@
 #include "scene.h"
 #include <concepts>
 #include <cstdlib>
+#include <chrono>
 
 template <typename T>
 concept Number = std::integral<T> || std::floating_point<T>;
@@ -23,8 +24,13 @@ private:
 	const int NUMBER_MAX_VALUE = 10;
 	const int WAIT_PER_VALUE = 1;
 
+	float currentSum;
+	float currentNumber;
+	std::chrono::steady_clock::time_point lastNumTime;
+
 	SumGameState currentState;
 	bool isHardMode;
+	bool isCheatMode;
 
 public:
 
