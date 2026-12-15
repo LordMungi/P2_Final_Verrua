@@ -30,7 +30,7 @@ float MinigameSums::getAnswer()
 		cout << "\tANSWER: ";
 
 		cin >> answer;
-		if (!cin)
+		if (!cin || answer <= 0)
 		{
 			cin.clear();
 			cin.ignore();
@@ -42,6 +42,15 @@ float MinigameSums::getAnswer()
 		system("cls");
 	} while (!isValid);
 	return answer;
+}
+
+void MinigameSums::startSum()
+{
+	system("cls");
+	currentState = SumGameState::Playing;
+	lastNumTime = chrono::steady_clock::now() - chrono::seconds(WAIT_PER_VALUE);
+	currentSum = 0;
+	numbersShown = 0;
 }
 
 void MinigameSums::Update()
@@ -76,12 +85,9 @@ void MinigameSums::Update()
 			else
 				isHardMode = true;
 
-			system("cls");
-			currentState = SumGameState::Playing;
-			lastNumTime = chrono::steady_clock::now() - chrono::seconds(WAIT_PER_VALUE);
-			currentSum = 0;
+			startSum();
+			timesAnswered = 0;
 			answeredCorrectly = 0;
-			numbersShown = 0;
 		}
 		break;
 	}
@@ -111,7 +117,15 @@ void MinigameSums::Update()
 	}
 	case SumGameState::Answering:
 	{
-		getAnswer();
+		if (currentSum - getAnswer() < 0.001f)
+			answeredCorrectly++;
+		timesAnswered++;
+
+		if (timesAnswered >= CALCULATED_RESULTS)
+			currentState = SumGameState::Ending;
+		else
+			startSum();
+
 		break;
 	}
 
@@ -151,12 +165,17 @@ void MinigameSums::Draw()
 		cout << "\n";
 		cout << "\t" << (currentNumber >= 0 ? "+" : "") << currentNumber << "                       \n";
 		cout << "\n";
-		if (isCheatMode) cout << "\tSum: " << currentSum << "\n";
+		if (isCheatMode) cout << "\tSum: " << currentSum << "       \n";
 		else cout << "                                    ";
 		break;
 	case SumGameState::Ending:
-		break;
-	default:
+		cout << "\n";
+		cout << "\tSUMS MINIGAME\n";
+		cout << "\n";
+		cout << "\tDifficulty: " << (isHardMode ? "HARD" : "NORMAL") << "\n";
+		cout << "\tCorrect answers: " << answeredCorrectly << "/" << CALCULATED_RESULTS << "\n";
+		cout << "\n";
+		cout << "\tPress 0 to exit...\n";
 		break;
 	}
 }

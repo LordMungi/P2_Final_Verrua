@@ -44,7 +44,9 @@ public:
 
 	template <Number T>
 	T getSumNumber();
+	
 	float getAnswer();
+	void startSum();
 
 	void Update() override;
 	void Draw() override;
