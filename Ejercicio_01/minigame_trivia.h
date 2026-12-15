@@ -20,8 +20,8 @@ enum class TriviaCategory
 
 struct TriviaQuestion
 {
-	std::string question;
-	std::string answers[4];
+	char question[64];
+	char answers[4][16];
 	int correctAnswer;
 };
 
