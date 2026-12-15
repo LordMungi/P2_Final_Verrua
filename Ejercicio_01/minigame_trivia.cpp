@@ -47,7 +47,7 @@ void MinigameTrivia::LoadQuestions(TriviaCategory category)
 	{
 		for (const auto& file : filesystem::recursive_directory_iterator(path))
 		{
-			if (file.is_regular_file() && file.path().extension() == ".question")
+			if (file.is_regular_file() && file.path().extension() == ".ask")
 			{
 				ifstream inputStream(file.path(), ios::in | ios::binary);
 				if (!inputStream.is_open())
@@ -59,20 +59,20 @@ void MinigameTrivia::LoadQuestions(TriviaCategory category)
 			}
 		}
 
-		system("cls");
-		for (auto q : questions)
-		{
-			cout << "\n";
-			cout << "\t" << q.question << "\n";
-			cout << "\n";
-			for (int i = 0; i < 4; i++)
-			{
-				cout << "\t" << (i == q.correctAnswer ? "+" : "-") << " ";
-				cout << q.answers[i] << "\n";
-			}
-			cout << "\n";
-		}
-		system("pause");
+		//system("cls");
+		//for (auto q : questions)
+		//{
+		//	cout << "\n";
+		//	cout << "\t" << q.question << "\n";
+		//	cout << "\n";
+		//	for (int i = 0; i < 4; i++)
+		//	{
+		//		cout << "\t" << (i == q.correctAnswer ? "+" : "-") << " ";
+		//		cout << q.answers[i] << "\n";
+		//	}
+		//	cout << "\n";
+		//}
+		//system("pause");
 	}
 	catch (const exception& e)
 	{

@@ -10,18 +10,18 @@ struct TriviaQuestion
 	int correctAnswer;
 };
 
-const string FILE_NAME = "one.question";
+const string FILE_NAME = "question_5.ask";
 
 void main()
 {
 	ofstream outputStream;
 
 	TriviaQuestion writeQuestion{};
-	strcpy_s(writeQuestion.question, "Who is the protagonist of Metal Gear Solid (1998)?");
-	strcpy_s(writeQuestion.answers[0], "Liquid Snake");
-	strcpy_s(writeQuestion.answers[1], "Solid Snake");
-	strcpy_s(writeQuestion.answers[2], "Venom Snake");
-	strcpy_s(writeQuestion.answers[3], "Big Snake");
+	strcpy_s(writeQuestion.question, "Which is the real name of Dr Eggman?");
+	strcpy_s(writeQuestion.answers[0], "Gerald Robotnik");
+	strcpy_s(writeQuestion.answers[1], "Ivo Robotnik");
+	strcpy_s(writeQuestion.answers[2], "Dr Pingas");
+	strcpy_s(writeQuestion.answers[3], "Dr Eggman");
 	writeQuestion.correctAnswer = 1;
 
 	try
@@ -44,7 +44,7 @@ void main()
 		inputStream.close();
 
 		cout << "\n";
-		cout << "\tFILE WRITTEN SUCCESSFULLY:\n";
+		cout << "\tFILE WRITTEN SUCCESSFULLY AT " << FILE_NAME << ":\n";
 		cout << "\t" << question.question << "\n";
 		cout << "\n";
 		for (int i = 0; i < 4; i++)
