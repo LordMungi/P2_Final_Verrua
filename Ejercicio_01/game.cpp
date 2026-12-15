@@ -1,5 +1,6 @@
 #include "game.h"
 #include "main_menu.h"
+#include "minigame_sums.h"
 
 Game::Game()
 {
@@ -9,7 +10,10 @@ Game::Game()
 
 Game::~Game()
 {
-	delete currentScene;
+	if (currentScene != nullptr)
+	{
+		delete currentScene;
+	}
 }
 
 void Game::run()
@@ -27,11 +31,16 @@ void Game::run()
 
 void Game::changeScene(SceneType scene)
 {
+	delete currentScene;
+	currentScene = nullptr;
+
 	switch (scene)
 	{
 	case SceneType::MainMenu:
+		currentScene = new MainMenu();
 		break;
 	case SceneType::MinigameSums:
+		currentScene = new MinigameSums();
 		break;
 	case SceneType::MinigameTrivia:
 		break;

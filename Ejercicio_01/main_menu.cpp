@@ -7,6 +7,8 @@ using namespace std;
 
 MainMenu::MainMenu()
 {
+	system("cls");
+	type = SceneType::MainMenu;
 	nextScene = SceneType::MainMenu;
 	hideCursor();
 }

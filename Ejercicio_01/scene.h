@@ -3,6 +3,11 @@
 
 class Scene
 {
+protected:
+
+	SceneType nextScene;
+
+
 public:
 
 	SceneType type;
