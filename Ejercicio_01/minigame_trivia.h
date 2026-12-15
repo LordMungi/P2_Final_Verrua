@@ -1,4 +1,5 @@
 #pragma once
+#include <vector>
 #include "scene.h"
 
 enum class TriviaGameState
@@ -17,6 +18,13 @@ enum class TriviaCategory
 	Music
 };
 
+struct TriviaQuestion
+{
+	std::string question;
+	std::string answers[4];
+	int correctAnswer;
+};
+
 class MinigameTrivia : public Scene
 {
 private:
@@ -24,9 +32,13 @@ private:
 	TriviaGameState currentState;
 	bool isCheatMode;
 
+	std::vector<TriviaQuestion> questions;
+
 public:
 
 	MinigameTrivia();
+
+	void LoadQuestions(TriviaCategory category);
 
 	void Update() override;
 	void Draw() override;

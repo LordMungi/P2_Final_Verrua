@@ -16,6 +16,14 @@ MinigameTrivia::MinigameTrivia()
 	currentState = TriviaGameState::Starting;
 }
 
+void MinigameTrivia::LoadQuestions(TriviaCategory category)
+{
+	questions.clear();
+
+
+
+}
+
 void MinigameTrivia::Update()
 {
 	char input = '\0';
