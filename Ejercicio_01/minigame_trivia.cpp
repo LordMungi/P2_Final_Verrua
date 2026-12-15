@@ -3,6 +3,8 @@
 #include <iostream>
 #include <fstream>
 #include <filesystem>
+#include <algorithm>
+#include <random>
 #include "AwesomeLibrary.h"
 
 using namespace std;
@@ -59,20 +61,28 @@ void MinigameTrivia::LoadQuestions(TriviaCategory category)
 			}
 		}
 
-		//system("cls");
-		//for (auto q : questions)
-		//{
-		//	cout << "\n";
-		//	cout << "\t" << q.question << "\n";
-		//	cout << "\n";
-		//	for (int i = 0; i < 4; i++)
-		//	{
-		//		cout << "\t" << (i == q.correctAnswer ? "+" : "-") << " ";
-		//		cout << q.answers[i] << "\n";
-		//	}
-		//	cout << "\n";
-		//}
-		//system("pause");
+		random_device rd;
+		mt19937 gen(rd());
+		shuffle(questions.begin(), questions.end(), gen);
+
+		system("cls");
+		for (auto q : questions)
+		{
+			cout << "\n";
+			cout << "\t" << q.question << "\n";
+			cout << "\n";
+
+			string correctAnswerText = q.answers[q.correctAnswer];
+			shuffle(begin(q.answers), end(q.answers), gen);
+
+			for (int i = 0; i < 4; i++)
+			{
+				cout << "\t" << (q.answers[i] == correctAnswerText ? "+" : "-") << " ";
+				cout << q.answers[i] << "\n";
+			}
+			cout << "\n";
+		}
+		system("pause");
 	}
 	catch (const exception& e)
 	{
