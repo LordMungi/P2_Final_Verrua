@@ -17,12 +17,12 @@ void main()
 	ofstream outputStream;
 
 	TriviaQuestion writeQuestion{};
-	strcpy_s(writeQuestion.question, "Which is the real name of Dr Eggman?");
-	strcpy_s(writeQuestion.answers[0], "Gerald Robotnik");
-	strcpy_s(writeQuestion.answers[1], "Ivo Robotnik");
-	strcpy_s(writeQuestion.answers[2], "Dr Pingas");
-	strcpy_s(writeQuestion.answers[3], "Dr Eggman");
-	writeQuestion.correctAnswer = 1;
+	strcpy_s(writeQuestion.question, "How many keys does a full size piano have?");
+	strcpy_s(writeQuestion.answers[0], "66");
+	strcpy_s(writeQuestion.answers[1], "76");
+	strcpy_s(writeQuestion.answers[2], "88");
+	strcpy_s(writeQuestion.answers[3], "92");
+	writeQuestion.correctAnswer = 2;
 
 	try
 	{
