@@ -44,7 +44,7 @@ void MinigameSums::Update()
 		else
 			cout << getSumNumber<float>() << " ";
 
-
+		system("pause");
 		break;
 	case SumGameState::Ending:
 		break;

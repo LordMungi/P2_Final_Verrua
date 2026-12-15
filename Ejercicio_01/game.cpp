@@ -1,9 +1,12 @@
 #include "game.h"
 #include "main_menu.h"
 #include "minigame_sums.h"
+#include <cstdlib>
+#include <time.h>
 
 Game::Game()
 {
+	srand(static_cast<unsigned int>(time(0)));
 	isRunning = true;
 	currentScene = new MainMenu();
 }
